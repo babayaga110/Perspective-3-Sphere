@@ -1,0 +1,5 @@
+{
+  "name": "Perspective-3-Sphere",
+  "description": "An interactive 3D concept demo showing how different viewpoints reveal different aspects of a dynamic 3-sphere system.",
+  "requestFramePermissions": []
+}
